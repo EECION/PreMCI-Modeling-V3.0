@@ -1,0 +1,53 @@
+{
+  "config": {
+    "data_path": "",
+    "quick_test": true,
+    "backbone": "ResNet50-64",
+    "test_class": "Normal Control",
+    "batch_size": 16,
+    "lr": 1e-5,
+    "weight_decay": 1e-4,
+    "epochs": 2,
+    "gamma": 256,
+    "tau": 0.4,
+    "optimizer": "AdamW",
+    "scheduler": "Cosine",
+    "grad_clip": 0.5,
+    "patience": 10,
+    "auto_save": true,
+    "save_interval": 1,
+    "checkpoint_path": "",
+    "checkpoint_file": "",
+    "use_pretrained": false,
+    "weights_path": "",
+    "lambda_in": 0.1,
+    "lambda_cross": 0.1,
+    "lambda_hybrid": 0.1,
+    "lambda_single": 0.1,
+    "lambda_causal": 0.1,
+    "structure_dir": "Structure",
+    "dynamics_dir": "Dynamics"
+  },
+  "premci_classes": {
+    "classes": [
+      "Normal Control",
+      "SCD",
+      "Obj-SCD",
+      "EMCI",
+      "LMCI",
+      "Mild AD",
+      "Moderate AD",
+      "Severe AD"
+    ],
+    "descriptions": {
+      "Normal Control": "Health control group",
+      "SCD": "Subjective Cognitive Decline",
+      "Obj-SCD": "Objectively-defined Subtle Cognitive Decline",
+      "EMCI": "Early Mild Cognitive Impairment",
+      "LMCI": "Late Mild Cognitive Impairment",
+      "Mild AD": "Mild Alzheimer's Disease",
+      "Moderate AD": "Moderate Alzheimer's Disease",
+      "Severe AD": "Severe Alzheimer's Disease"
+    }
+  }
+}

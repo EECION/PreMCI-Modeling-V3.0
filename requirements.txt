@@ -1,0 +1,148 @@
+# CIRL GUI Trainer 依赖包
+#
+# 安装命令: pip install -r requirements.txt
+#
+# 建议使用虚拟环境:
+# python -m venv venv
+# source venv/bin/activate  # Linux/Mac
+# venv\Scripts\activate     # Windows
+# pip install -r requirements.txt
+
+# ==================== 核心深度学习框架 ====================
+# PyTorch 和 torchvision (根据您的CUDA版本选择合适的安装命令)
+# CUDA 11.8
+# torch==2.1.0+cu118 torchvision==0.16.0+cu118 torchaudio==2.1.0 --index-url https://download.pytorch.org/whl/cu118
+# CUDA 12.1
+# torch==2.1.0+cu121 torchvision==0.16.0+cu121 torchaudio==2.1.0 --index-url https://download.pytorch.org/whl/cu121
+# CPU版本
+# torch==2.1.0 torchvision==0.16.0 torchaudio==2.1.0
+
+# 通用版本 (自动检测CUDA)
+torch>=2.0.0
+torchvision>=0.15.0
+torchaudio>=2.0.0
+
+# ==================== 科学计算和数据处理 ====================
+numpy>=1.21.0
+pandas>=1.3.0
+scipy>=1.7.0
+
+# ==================== 机器学习 ====================
+scikit-learn>=1.0.0
+lightgbm>=3.3.0  # 可选，用于某些高级分析功能
+
+# ==================== 图像处理和计算机视觉 ====================
+Pillow>=8.3.0
+opencv-python>=4.5.0
+scikit-image>=0.18.0
+
+# ==================== 数据可视化和绘图 ====================
+matplotlib>=3.5.0
+seaborn>=0.11.0
+plotly>=5.0.0  # 可选，用于交互式可视化
+
+# ==================== GUI框架 ====================
+PyQt5>=5.15.0
+# 或者使用PyQt6 (推荐用于新项目)
+# PyQt6>=6.0.0
+
+# ==================== 配置和数据序列化 ====================
+PyYAML>=5.4.0
+toml>=0.10.0  # 可选，用于TOML配置文件支持
+jsonschema>=3.2.0  # 可选，用于配置文件验证
+
+# ==================== 数据处理和增强 ====================
+albumentations>=1.1.0  # 强大的图像增强库
+imgaug>=0.4.0  # 另一个图像增强选项
+
+# ==================== 进度条和界面美化 ====================
+tqdm>=4.62.0
+rich>=10.0.0  # 美化控制台输出
+
+# ==================== 日志和调试 ====================
+colorlog>=6.0.0  # 彩色日志输出
+loguru>=0.5.0  # 更简单的日志库 (可选)
+
+# ==================== 测试框架 ====================
+pytest>=6.0.0
+pytest-cov>=2.12.0  # 测试覆盖率
+pytest-qt>=4.0.0  # Qt应用测试
+
+# ==================== 性能分析和优化 ====================
+psutil>=5.8.0  # 系统监控
+memory-profiler>=0.60.0  # 内存分析
+thop>=0.0.31  # PyTorch模型参数量计算
+
+# ==================== 开发工具 (可选) ====================
+# 代码格式化
+black>=21.0.0
+isort>=5.9.0
+autopep8>=1.5.0
+
+# 代码检查
+flake8>=3.9.0
+mypy>=0.910  # 类型检查
+
+# 文档生成
+sphinx>=4.0.0
+sphinx-rtd-theme>=0.5.0
+
+# ==================== 数据集相关 (可选) ====================
+# 如果需要下载预训练模型或数据集
+kaggle>=1.5.0
+datasets>=1.18.0  # HuggingFace数据集
+
+# ==================== 模型部署 (可选) ====================
+# 如果需要模型导出和部署
+onnx>=1.10.0
+onnxruntime>=1.8.0
+
+# ==================== 特定功能依赖 ====================
+# Fourier变换相关
+scikit-image>=0.18.0  # 已在上面包含
+
+# 多进程处理
+joblib>=1.0.0
+
+# 文件系统操作
+pathlib2>=2.3.0  # Python<3.4需要，Python3.4+已内置
+
+# ==================== 开发环境建议 ====================
+# 推荐使用 conda 环境，可以更方便地管理PyTorch和CUDA版本
+# conda create -n ciim_trainer python=3.9
+# conda activate ciim_trainer
+# conda install pytorch torchvision torchaudio pytorch-cuda=11.8 -c pytorch -c nvidia
+# pip install -r requirements.txt
+
+# ==================== 版本建议 ====================
+# Python版本要求: Python >= 3.8
+# 推荐版本: Python 3.9 或 3.10
+
+# ==================== 安装说明 ====================
+# 1. 首先安装PyTorch (请根据您的CUDA版本选择合适的命令)
+#    访问 https://pytorch.org/get-started/locally/ 获取最新安装命令
+#
+# 2. 安装其他依赖
+#    pip install -r requirements.txt
+#
+# 3. 验证安装
+#    python -c "import torch; print(f'PyTorch版本: {torch.__version__}')"
+#    python -c "import PyQt5; print('PyQt5安装成功')"
+#    python main.py  # 启动GUI应用
+
+# ==================== 故障排除 ====================
+# 如果遇到安装问题，请尝试:
+# 1. 升级pip: pip install --upgrade pip
+# 2. 使用国内镜像: pip install -i https://pypi.tuna.tsinghua.edu.cn/simple -r requirements.txt
+# 3. 分别安装核心依赖: pip install torch torchvision PyQt5 numpy matplotlib seaborn
+# 4. 如果编译问题，考虑使用预编译wheel或conda
+
+# ==================== 平台特定依赖 ====================
+# Windows特定 (可选)
+pywin32>=227  # Windows系统API
+
+# macOS特定 (可选)
+pyobjc>=8.0  # macOS系统API
+
+# Linux特定 (可选)
+python-xlib>=0.17  # X11接口

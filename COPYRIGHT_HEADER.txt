@@ -1,0 +1,13 @@
+PreMCI-Modeling-V3.0
+
+This project is part of PreMCI-Modeling-V3.0.
+
+PreMCI-Modeling-V3.0 is licensed under the Creative Commons
+Attribution-NonCommercial-NoDerivatives 4.0 International License.
+
+You should have received a copy of the license along with this
+work. If not, see <http://creativecommons.org/licenses/by-nc-nd/4.0/>.
+
+For academic use, please cite the project appropriately.
+
+For other uses, please contact: yuzhou@haust.edu.cn
